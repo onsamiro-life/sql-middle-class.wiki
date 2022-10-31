@@ -1,4 +1,4 @@
-<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">조인(JOIN/h1>
+<h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">조인(JOIN)</h1>
 <ul>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki">Intro</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A1.-Join-%EA%B0%9C%EC%9A%94">Join 개요</li>
