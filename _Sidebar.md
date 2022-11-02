@@ -7,7 +7,7 @@
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A5.-Outer-Join">Outer Join</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A4.-Cross-Join">Cross Join</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A6.-Natural-Join">Natural Join</li>
-    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A7.-ANSI-Join">ANSI Join</li>
+    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A7.-ANSI-ISO-SQL%EC%9D%98-JOIN">ANSI Join</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/A7.-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC">서브쿼리</li>
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">조인수행원리</h1>
