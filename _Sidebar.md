@@ -17,7 +17,7 @@
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">서브쿼리(SubQuery)</h1>
 <ul>
-    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B1.-%EC%84%9C%EB%B8%8C%EC%BF%BC%EB%A6%AC">서브쿼리</li>
+    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/C1.-SubQuery">서브쿼리</li>
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">주요 객체</h1>
 <ul>
