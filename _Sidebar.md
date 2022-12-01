@@ -14,7 +14,7 @@
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B1.-NL-Join">NL Join</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B2.-Sort-Merge-Join">Sort Merge Join</li>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B3.-Hash-Join">Hash Join</li>
-    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B4.-Explain-Plan">실행계획</li>
+    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/B4.-Execution-plan">실행계획</li>
 
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">서브쿼리(SubQuery)</h1>
