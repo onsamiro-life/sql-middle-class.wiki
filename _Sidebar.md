@@ -20,7 +20,6 @@
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">인덱스</h1>
 <ul>
     <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/C1.%EC%9D%B8%EB%8D%B1%EC%8A%A4(index)%EC%9D%98-%EA%B0%9C%EB%85%90">인덱스의 개념</li>
-    <li><a href="https://github.com/onsamiro-life/sql-middle-class/wiki/C2.%EC%9D%B8%EB%8D%B1%EC%8A%A4%EC%9D%98-%EC%8A%A4%EC%BA%94%EB%B0%A9%EC%8B%9D">인덱스의 스캔방식</li>
 </ul>
 <h1><img src="https://user-images.githubusercontent.com/111207627/186042332-25387a61-a85c-4f0c-81ab-2af09e5be5e4.png">서브쿼리(SubQuery)</h1>
 <ul>
